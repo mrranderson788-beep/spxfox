@@ -1,61 +1,135 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oracle Labs</title>
+
 <style>
-body{
-background:#0f172a;
-color:white;
-font-family:Arial;
-text-align:center;
-padding:50px;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
-.button{
-background:#8b5cf6;
+
+body{
+background:#09090f;
 color:white;
-padding:15px 25px;
+}
+
+nav{
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#a855f7;
+}
+
+.btn{
+background:#a855f7;
+padding:12px 24px;
 border-radius:10px;
 text-decoration:none;
-display:inline-block;
-margin:10px;
+color:white;
+font-weight:bold;
 }
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+color:#b3b3b3;
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+margin-top:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:50px;
+}
+
 .card{
-background:#1e293b;
-padding:20px;
-border-radius:15px;
-margin:15px auto;
-max-width:400px;
+background:#15151f;
+padding:30px;
+border-radius:20px;
+border:1px solid #222;
+}
+
+.card h2{
+margin-bottom:15px;
+color:#a855f7;
+}
+
+footer{
+text-align:center;
+padding:40px;
+color:gray;
 }
 </style>
 </head>
+
 <body>
 
-<h1>🔮 Oracle Labs</h1>
+<nav>
+<div class="logo">🔮 Oracle Labs</div>
+<a href="#" class="btn">Launch Token</a>
+</nav>
 
-<h3>AI-Powered Token Launches on Solana</h3>
+<section class="hero">
+<h1>Launch the Future</h1>
 
 <p>
-Launch coins. Build communities. Explore the future of AI-powered crypto.
+The AI-powered Solana launchpad where every trade rewards intelligence.
 </p>
 
-<a class="button" href="#">Launch Token</a>
+<div class="buttons">
+<a href="#" class="btn">Explore Projects</a>
+</div>
+</section>
 
-<a class="button" href="#">Explore Projects</a>
+<section class="cards">
 
 <div class="card">
 <h2>🚀 Launch</h2>
-<p>Create community-driven tokens.</p>
+<p>Create and launch new Solana projects.</p>
 </div>
 
 <div class="card">
 <h2>🤖 AI Rewards</h2>
-<p>Earn rewards inspired by the future of AI.</p>
+<p>Earn rewards powered by AI-driven ecosystems.</p>
 </div>
 
 <div class="card">
 <h2>⚡ Fast</h2>
-<p>Built for the Solana ecosystem.</p>
+<p>Built for speed on Solana.</p>
 </div>
+
+</section>
+
+<footer>
+Oracle Labs © 2026
+</footer>
 
 </body>
 </html>
