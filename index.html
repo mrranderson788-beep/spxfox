@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oracle Labs</title>
+
+<title>Oracle Labs | Solana Wallet Tracker</title>
 
 <style>
+
 *{
 margin:0;
 padding:0;
@@ -14,122 +16,169 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#09090f;
+background:#050816;
 color:white;
 }
 
-nav{
-padding:20px 60px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+header{
+padding:20px;
+text-align:center;
 border-bottom:1px solid #222;
 }
 
 .logo{
-font-size:28px;
+font-size:42px;
 font-weight:bold;
-color:#a855f7;
+background:linear-gradient(90deg,#9945FF,#14F195);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
 }
 
-.btn{
-background:#a855f7;
-padding:12px 24px;
-border-radius:10px;
-text-decoration:none;
-color:white;
-font-weight:bold;
+.subtitle{
+color:#aaa;
+margin-top:10px;
 }
 
 .hero{
+padding:80px 20px;
 text-align:center;
-padding:120px 20px;
 }
 
 .hero h1{
-font-size:70px;
-margin-bottom:20px;
+font-size:60px;
+margin-bottom:15px;
 }
 
 .hero p{
-font-size:24px;
-color:#b3b3b3;
+font-size:20px;
+color:#bbb;
 max-width:700px;
 margin:auto;
 }
 
-.buttons{
-margin-top:40px;
+.search-box{
+max-width:900px;
+margin:40px auto;
 }
 
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-padding:50px;
+.search-box input{
+width:100%;
+padding:18px;
+background:#111827;
+border:1px solid #333;
+border-radius:14px;
+color:white;
+font-size:16px;
+}
+
+.search-box button{
+margin-top:15px;
+padding:15px 30px;
+background:#14F195;
+border:none;
+border-radius:12px;
+font-weight:bold;
+cursor:pointer;
+font-size:18px;
+}
+
+.dashboard{
+display:none;
+max-width:1000px;
+margin:40px auto;
+padding:20px;
 }
 
 .card{
-background:#15151f;
-padding:30px;
+background:#111827;
+padding:25px;
 border-radius:20px;
-border:1px solid #222;
+margin-bottom:20px;
 }
 
 .card h2{
+color:#14F195;
 margin-bottom:15px;
-color:#a855f7;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.value{
+font-size:28px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.coming{
+color:#14F195;
+padding-top:10px;
 }
 
 footer{
+padding:50px;
 text-align:center;
-padding:40px;
 color:gray;
 }
+
 </style>
 </head>
 
 <body>
 
-<nav>
+<header>
+
 <div class="logo">🔮 Oracle Labs</div>
-<a href="#" class="btn">Launch Token</a>
-</nav>
+
+<div class="subtitle">
+Track Solana Wallets. Follow Smart Money. Monitor Trades.
+</div>
+
+</header>
 
 <section class="hero">
-<h1>Launch the Future</h1>
+
+<h1>Wallet Tracker</h1>
 
 <p>
-The AI-powered Solana launchpad where every trade rewards intelligence.
+Track public Solana wallets without connecting a wallet or entering a private key.
 </p>
 
-<div class="buttons">
-<a href="#" class="btn">Explore Projects</a>
-</div>
-</section>
+<div class="search-box">
 
-<section class="cards">
+<input
+id="wallet"
+placeholder="Enter Solana Wallet Address">
 
-<div class="card">
-<h2>🚀 Launch</h2>
-<p>Create and launch new Solana projects.</p>
-</div>
+<button onclick="trackWallet()">
+Track Wallet
+</button>
 
-<div class="card">
-<h2>🤖 AI Rewards</h2>
-<p>Earn rewards powered by AI-driven ecosystems.</p>
-</div>
-
-<div class="card">
-<h2>⚡ Fast</h2>
-<p>Built for speed on Solana.</p>
 </div>
 
 </section>
 
-<footer>
-Oracle Labs © 2026
-</footer>
+<div class="dashboard" id="dashboard">
 
-</body>
-</html>
+<div class="card">
+<h2>Tracked Wallet</h2>
+<div id="walletDisplay"></div>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h2>Portfolio Value</h2>
+<div class="value">Coming Soon</div>
+</div>
+
+<div class="card">
+<h2>Recent Trades</h2>
+<div class="value">Coming Soon</div>
+</div>
+
+<div class="card">
+<h2>Profit / Loss</h2
